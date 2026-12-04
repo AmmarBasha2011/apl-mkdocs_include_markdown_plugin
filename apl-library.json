@@ -1,0 +1,20 @@
+{
+  "name": "mkdocs_include_markdown_plugin",
+  "package": "mkdocs-include-markdown-plugin",
+  "version": "1.0.0",
+  "title": "مكتبة mkdocs_include_markdown_plugin — مكتبة mkdocs_include_markdown_plugin للغة APL للغة APL",
+  "description": "مكتبة mkdocs_include_markdown_plugin للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_include_markdown_plugin.",
+  "entry": "mkdocs_include_markdown_plugin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mkdocs-include-markdown-plugin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mkdocs_include_markdown_plugin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_include_markdown_plugin"
+}
